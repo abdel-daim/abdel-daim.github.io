@@ -33,18 +33,24 @@ h2{font-family:Fraunces,serif;font-size:1.6rem;margin-bottom:20px;display:flex;a
 h2::after{content:"";flex:1;height:1px;background:var(--line)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .grid2{grid-template-columns:repeat(2,1fr)}
+.vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vcard .frame{position:relative;padding-top:56.25%}.vcard iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vcard .meta{padding:14px 18px}.vcard .cat{font-size:.75rem;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.04em}.vcard h3{font-size:.98rem;margin-top:4px}
+.channel{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--accent-soft);border-radius:12px;padding:18px 22px;margin-bottom:18px}
+.channel p{color:var(--ink);font-size:.95rem}.channel .ar{font-weight:600;font-size:1.05rem}
 .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
 .card h3{font-size:1.02rem;margin-bottom:6px}.card p{color:var(--muted);font-size:.92rem}
 .soon{display:inline-block;margin-top:10px;font-size:.75rem;font-weight:600;color:#9a6b00;background:#fff4d6;padding:3px 10px;border-radius:99px}
 ul.list{list-style:none}ul.list li{padding:10px 0;border-bottom:1px solid var(--line)}
 .note{background:#fff8e8;border-left:4px solid #e0a100;padding:16px 20px;border-radius:8px;font-size:.92rem;color:#5a4500}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem;text-align:center}
-@media(max-width:760px){header{grid-template-columns:1fr;text-align:center;padding-top:48px}header img{margin:0 auto}.tags,.btns{justify-content:center}.stats{grid-template-columns:repeat(2,1fr)}.grid,.grid2{grid-template-columns:1fr}nav ul{display:none}h1{font-size:2rem}}
+@media(max-width:760px){header{grid-template-columns:1fr;text-align:center;padding-top:48px}header img{margin:0 auto}.tags,.btns{justify-content:center}.stats{grid-template-columns:repeat(2,1fr)}.grid,.grid2,.vgrid{grid-template-columns:1fr}nav ul{display:none}h1{font-size:2rem}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><span class="brand">M. M. Abdel-Daim</span>
-<ul><li><a href="#research">Research</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#tools">Open Tools</a></li><li><a href="#contact">Links</a></li></ul></div></nav>
+<ul><li><a href="#research">Research</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#tools">Open Tools</a></li><li><a href="#videos">Videos</a></li><li><a href="#contact">Links</a></li></ul></div></nav>
 
 <div class="wrap">
 <header>
@@ -53,7 +59,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <h1>Prof. Mohamed M. Abdel-Daim, Ph.D.</h1>
 <p class="role">Professor of Pharmacology, Toxicology, and Pharmacogenomics</p>
 <div class="tags"><span>Pharmacology</span><span>Toxicology</span><span>Pharmacogenomics</span><span>Research Methodology</span><span>AI in Research</span></div>
-<div class="btns"><a class="btn primary" href="https://scholar.google.com/citations?user=ptRhmSsAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a><a class="btn" href="https://github.com/abdel-daim" target="_blank" rel="noopener">GitHub</a></div>
+<div class="btns"><a class="btn primary" href="https://scholar.google.com/citations?user=ptRhmSsAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a><a class="btn" href="https://www.youtube.com/@ProfMohamedAbdelDaim" target="_blank" rel="noopener">YouTube</a><a class="btn" href="https://github.com/abdel-daim" target="_blank" rel="noopener">GitHub</a></div>
 </div>
 </header>
 
@@ -88,15 +94,28 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <div class="card"><h3>AI in Research</h3><p>Practical resources for using AI responsibly in research and teaching.</p><span class="soon">Coming soon</span></div>
 </div></section>
 
+<section id="videos"><h2>Educational Videos</h2>
+<div class="channel"><div><p class="ar" dir="rtl">تبسيط علوم الأدوية والسموم والصحة الواحدة</p><p>Simplifying pharmacology, toxicology, and One Health — Arabic &amp; English</p></div><a class="btn primary" href="https://www.youtube.com/@ProfMohamedAbdelDaim" target="_blank" rel="noopener">Visit the channel</a></div>
+<div class="vgrid" id="vgrid"></div>
+<noscript><p><a href="https://www.youtube.com/@ProfMohamedAbdelDaim">Watch the videos on YouTube</a></p></noscript>
+</section>
+
 <section><div class="note">⚠️ All scientific content shared here is for educational purposes only and does not replace consultation with qualified healthcare professionals.</div></section>
 
 <section id="contact"><h2>Links</h2>
 <ul class="list">
 <li>📚 <a href="https://scholar.google.com/citations?user=ptRhmSsAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+<li>▶️ <a href="https://www.youtube.com/@ProfMohamedAbdelDaim" target="_blank" rel="noopener">YouTube — @ProfMohamedAbdelDaim</a></li>
 <li>💻 <a href="https://github.com/abdel-daim" target="_blank" rel="noopener">GitHub — github.com/abdel-daim</a></li>
 <li>📍 Jeddah, Saudi Arabia</li>
 </ul></section>
 </div>
 <footer>© 2026 Mohamed M. Abdel-Daim · Ph.D., Kobe University Graduate School of Medicine, Japan</footer>
+<script>
+fetch('videos.json').then(r=>r.json()).then(list=>{
+const g=document.getElementById('vgrid');const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+g.innerHTML=list.map(v=>'<div class="vcard"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.id)+'" title="'+esc(v.title)+'" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><div class="meta"><span class="cat">'+esc(v.category)+'</span><h3>'+esc(v.title)+'</h3></div></div>').join('');
+}).catch(()=>{});
+</script>
 </body>
 </html>
