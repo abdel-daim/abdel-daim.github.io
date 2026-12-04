@@ -32,13 +32,14 @@ section{padding:8px 0 56px}
 h2{font-family:Fraunces,serif;font-size:1.6rem;margin-bottom:20px;display:flex;align-items:center;gap:12px}
 h2::after{content:"";flex:1;height:1px;background:var(--line)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid2{grid-template-columns:repeat(2,1fr)}
 .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
 .card h3{font-size:1.02rem;margin-bottom:6px}.card p{color:var(--muted);font-size:.92rem}
 .soon{display:inline-block;margin-top:10px;font-size:.75rem;font-weight:600;color:#9a6b00;background:#fff4d6;padding:3px 10px;border-radius:99px}
 ul.list{list-style:none}ul.list li{padding:10px 0;border-bottom:1px solid var(--line)}
 .note{background:#fff8e8;border-left:4px solid #e0a100;padding:16px 20px;border-radius:8px;font-size:.92rem;color:#5a4500}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem;text-align:center}
-@media(max-width:760px){header{grid-template-columns:1fr;text-align:center;padding-top:48px}header img{margin:0 auto}.tags,.btns{justify-content:center}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}nav ul{display:none}h1{font-size:2rem}}
+@media(max-width:760px){header{grid-template-columns:1fr;text-align:center;padding-top:48px}header img{margin:0 auto}.tags,.btns{justify-content:center}.stats{grid-template-columns:repeat(2,1fr)}.grid,.grid2{grid-template-columns:1fr}nav ul{display:none}h1{font-size:2rem}}
 </style>
 </head>
 <body>
@@ -80,7 +81,8 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 </ul></section>
 
 <section id="tools"><h2>Open Educational Tools</h2>
-<div class="grid">
+<div class="grid grid2">
+<div class="card"><h3>Pharmacology &amp; Toxicology</h3><p>Interactive resources on drug action, adverse effects, and poisoning management for students.</p><span class="soon">Coming soon</span></div>
 <div class="card"><h3>Pharmacogenomics</h3><p>Interactive tools that explain gene–drug interactions for students.</p><span class="soon">Coming soon</span></div>
 <div class="card"><h3>Research Methodology</h3><p>Templates and guides for planning and reporting research.</p><span class="soon">Coming soon</span></div>
 <div class="card"><h3>AI in Research</h3><p>Practical resources for using AI responsibly in research and teaching.</p><span class="soon">Coming soon</span></div>
