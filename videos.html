@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Library | Prof. Mohamed M. Abdel-Daim</title>
+<meta name="description" content="Educational videos in pharmacology, toxicology, pharmacogenomics and One Health, in Arabic and English, organized by playlist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--muted:#5c6475;--accent:#0f766e;--accent-soft:#e6f4f2;--line:#e3e6ec;--bg:#fbfbf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(251,251,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav .brand{font-family:Fraunces,serif;font-weight:700;font-size:1.1rem;color:var(--ink)}
+.hero{padding:56px 0 28px}
+h1{font-family:Fraunces,serif;font-size:2.4rem;line-height:1.15}
+.sub{color:var(--muted);margin:10px 0 4px;font-size:1.05rem}.ar{font-weight:600;font-size:1.1rem}
+.btns{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.btn{padding:10px 18px;border-radius:8px;font-weight:600;font-size:.92rem;border:1px solid var(--ink);color:var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}.btn:hover{text-decoration:none;opacity:.88}
+.counts{color:var(--muted);font-size:.9rem;margin-top:14px}
+section{padding:8px 0 44px}
+h2{font-family:Fraunces,serif;font-size:1.5rem;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.frame{position:relative;padding-top:56.25%}.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.fcard h3{font-size:.92rem;padding:12px 14px;font-weight:600}
+.tools{position:sticky;top:60px;background:var(--bg);padding:12px 0;z-index:4;border-bottom:1px solid var(--line);margin-bottom:24px}
+.tools input{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-top:10px;padding-bottom:4px}
+.chips a{white-space:nowrap;background:var(--accent-soft);color:var(--accent);font-size:.8rem;font-weight:600;padding:5px 12px;border-radius:99px}
+.pl{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:22px;scroll-margin-top:150px}
+.plhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.plhead h3{font-family:Fraunces,serif;font-size:1.2rem}
+.plhead small{color:var(--muted);font-size:.85rem;margin-left:8px;font-family:Inter,sans-serif}
+.plhead .btn{padding:7px 14px;font-size:.85rem}
+.vlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.v{display:block;color:var(--ink);border-radius:10px;transition:transform .15s}
+.v:hover{text-decoration:none;transform:translateY(-2px)}
+.v img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:var(--line);display:block}
+.v span{display:block;font-size:.86rem;margin-top:7px;line-height:1.4}
+.more{margin-top:14px;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 14px;font:inherit;font-size:.86rem;color:var(--accent);cursor:pointer}
+.empty{color:var(--muted);text-align:center;padding:30px}
+.note{background:#fff8e8;border-left:4px solid #e0a100;padding:16px 20px;border-radius:8px;font-size:.92rem;color:#5a4500}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr}h1{font-size:1.9rem}.vlist{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="./">M. M. Abdel-Daim</a><a href="./">← Home</a></div></nav>
+<div class="wrap">
+<div class="hero">
+<h1>Video Library</h1>
+<p class="sub ar" dir="rtl">تبسيط علوم الأدوية والسموم والصحة الواحدة</p>
+<p class="sub">Pharmacology, toxicology, pharmacogenomics, and One Health, explained in Arabic &amp; English</p>
+<div class="btns"><a class="btn primary" href="https://www.youtube.com/@ProfMohamedAbdelDaim?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a><a class="btn" href="https://www.youtube.com/@ProfMohamedAbdelDaim" target="_blank" rel="noopener">Visit the channel</a></div>
+<p class="counts" id="counts"></p>
+</div>
+
+<section><h2>Featured</h2><div class="fgrid" id="featured"></div></section>
+
+<section>
+<h2>Playlists</h2>
+<div class="tools"><input id="q" type="search" placeholder="Search all videos… / ابحث في كل الحلقات" aria-label="Search videos"><div class="chips" id="chips"></div></div>
+<div id="lists"></div>
+<p class="empty" id="empty" hidden>No videos match your search.</p>
+</section>
+
+<p class="note">⚠️ All scientific content shared here is for educational purposes only and does not replace consultation with qualified healthcare professionals.</p>
+</div>
+<footer>© 2026 Mohamed M. Abdel-Daim · <a href="./">Academic website</a> · <a href="https://www.youtube.com/@ProfMohamedAbdelDaim">YouTube</a></footer>
+<noscript><p style="text-align:center"><a href="https://www.youtube.com/@ProfMohamedAbdelDaim/playlists">Browse the playlists on YouTube</a></p></noscript>
+<script>
+const SHOW=8;
+const esc=x=>String(x||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const yt=id=>'https://www.youtube.com/watch?v='+encodeURIComponent(id);
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'list';
+fetch('library.json').then(r=>r.json()).then(lib=>{
+  const total=new Set(lib.playlists.flatMap(p=>p.videos.map(v=>v.id))).size;
+  document.getElementById('counts').textContent=total+' videos · '+lib.playlists.length+' playlists';
+  document.getElementById('featured').innerHTML=lib.featured.map(v=>'<div class="fcard"><div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.id)+'" title="'+esc(v.t)+'" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><h3 dir="auto">'+esc(v.t)+'</h3></div>').join('');
+  const ids=lib.playlists.map((p,i)=>slug(p.title.split('|')[0])+'-'+i);
+  document.getElementById('chips').innerHTML=lib.playlists.map((p,i)=>'<a href="#'+ids[i]+'" dir="auto">'+esc(p.title.split('|')[0].trim())+'</a>').join('');
+  document.getElementById('lists').innerHTML=lib.playlists.map((p,i)=>'<div class="pl" id="'+ids[i]+'"><div class="plhead"><h3 dir="auto">'+esc(p.title)+'<small>'+p.videos.length+' videos</small></h3><a class="btn" href="https://www.youtube.com/playlist?list='+encodeURIComponent(p.id)+'" target="_blank" rel="noopener">▶ Play all</a></div><div class="vlist">'+p.videos.map((v,j)=>'<a class="v" data-t="'+esc((v.t||'').toLowerCase())+'"'+(j>=SHOW?' data-extra hidden':'')+' href="'+yt(v.id)+'" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/'+encodeURIComponent(v.id)+'/mqdefault.jpg" alt="" loading="lazy"><span dir="auto">'+esc(v.t)+'</span></a>').join('')+'</div>'+(p.videos.length>SHOW?'<button class="more" type="button">Show all '+p.videos.length+' videos</button>':'')+'</div>').join('');
+  document.querySelectorAll('.more').forEach(b=>b.onclick=()=>{b.closest('.pl').querySelectorAll('[data-extra]').forEach(a=>a.hidden=false);b.remove()});
+  document.getElementById('q').addEventListener('input',e=>{
+    const q=e.target.value.trim().toLowerCase();let any=false;
+    document.querySelectorAll('.pl').forEach(pl=>{let n=0;pl.querySelectorAll('.v').forEach(a=>{const m=q?a.dataset.t.includes(q):!a.hasAttribute('data-extra')||!pl.querySelector('.more');a.hidden=!m;if(m)n++});pl.hidden=q&&!n;if(n)any=true;const mb=pl.querySelector('.more');if(mb)mb.hidden=!!q});
+    document.getElementById('empty').hidden=any||!q;
+  });
+}).catch(()=>{document.getElementById('lists').innerHTML='<p class="empty"><a href="https://www.youtube.com/@ProfMohamedAbdelDaim/playlists">Browse the playlists on YouTube</a></p>'});
+</script>
+</body>
+</html>
